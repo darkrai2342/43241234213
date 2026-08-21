@@ -1,7 +1,7 @@
 {
 "status": 1,
 "left_menu_image":"https://i.postimg.cc/3wgXFWRq/image.png",  
-"update_isforce":true,  
+"update_isforce":false,  
 "update_isapk":true,  
 "update_title":"Update new version",  
 "update_content":"You cant update if you are using modded version. Please use official version to support developer.
